@@ -39,6 +39,20 @@ python -m pip install --upgrade pandas yfinance requests twstock
 
 ## 執行
 
+GitHub 首頁根目錄主程式：
+
+```bash
+python TWStockGGG.py
+```
+
+或雙擊：
+
+```text
+TWStockGGG.pyw
+```
+
+開發用同步檔：
+
 ```bash
 python src/TWStockGGG_current.py
 ```
